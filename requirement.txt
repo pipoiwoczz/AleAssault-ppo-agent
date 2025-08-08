@@ -1,0 +1,5 @@
+gymnasium
+gymnasium[atari]
+ale-py
+torch
+opencv-python
